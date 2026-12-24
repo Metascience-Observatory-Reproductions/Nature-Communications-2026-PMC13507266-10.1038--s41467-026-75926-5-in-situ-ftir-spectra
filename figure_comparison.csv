@@ -1,0 +1,9 @@
+panel,what,result
+Fig. 3h,brightness of the published map along the 1238 cm-1 band at the 13 potentials 0.1-0.7 V vs the file's absorbance there,r = 1.00 with Fig. 3h's own column labels; r = -0.55 with the labels reversed (as in Fig. S28)
+Fig. 3h,brightness of the published map along the 1388 cm-1 band at the 13 potentials 0.1-0.7 V vs the file's absorbance there,r = 0.86 with Fig. 3h's own column labels; r = -0.53 with the labels reversed (as in Fig. S28)
+Fig. 3h,brightness of the published map along the 1422 cm-1 band at the 13 potentials 0.1-0.7 V vs the file's absorbance there,r = 0.99 with Fig. 3h's own column labels; r = -0.87 with the labels reversed (as in Fig. S28)
+Fig. 3h,axis ranges,"published map: 1149-1549 cm-1 (from the 1200/1400 ticks and the frame), 0.1-0.7 V; file block: 1150-1500.35 cm-1, 0-0.7 V (15 columns, 13 inside the plotted potential range)"
+Fig. 3h,"colour of the published map at 1505-1545 cm-1 (beyond the block's last row) and at 1290-1330 cm-1, mean RGB over 0.15-0.65 V","1505-1545: (23, 118, 184); 1290-1330: (49, 133, 191); white page = (255, 255, 255)"
+Fig. S28,number of plotted spectra,15 traces in the published figure; 15 absorbance columns in the file
+Fig. S28,"band maxima of the bottom (largest) spectrum, published (+-0.9 cm-1 = 1 px) vs file","published 1237.0, 1387.0, 1422.3 cm-1; file column '0.7 V' 1238.09, 1388.24, 1421.47 cm-1"
+Fig. S28,"height of the 1388 cm-1 band of each trace (pixels, top to bottom) vs the file's band height per column",14 of 15 traces measurable at 1388 cm-1; r = 0.999 with the top trace = column B ('0 V') and the bottom = P ('0.7 V'); r = -0.846 in the opposite order
